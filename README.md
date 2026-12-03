@@ -30,32 +30,25 @@ Wet kitchen scraps compact quickly, block oxygen, and turn foul-smelling (`NH₃
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <img src="assets/20261126_172610.jpg.jpeg" alt="Front-Side Elevation" />
+    <td width="33%" align="center">
+      <img src="assets/front_view_idle.jpg" alt="Front-Side Elevation" />
       <br />
       <sub><b>1. Front Elevation</b> — Open 30×20×20 cm aluminum frame, 12V motor, 4 PVC paddles & 3-LED panel</sub>
     </td>
-    <td width="50%" align="center">
-      <img src="assets/20261126_172711.jpg.jpeg" alt="Angled Three-Quarter View" />
+    <td width="33%" align="center">
+      <img src="assets/front_view_active.jpg" alt="Operational Green LED State" />
       <br />
-      <sub><b>2. Three-Quarter View</b> — Staggered paddle geometry, 608ZZ lid bearing & clean wire harness</sub>
+      <sub><b>2. Live Monitoring</b> — MQ-135 active & solid Green LED confirming normal aerobic state</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/20261126_173003.jpg.jpeg" alt="Operational Green LED State" />
+    <td width="33%" align="center">
+      <img src="assets/top_view_layout.jpg" alt="Top-Down Plan View" />
       <br />
-      <sub><b>3. Live Monitoring</b> — MQ-135 active & solid Green LED confirming normal aerobic state</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/20261126_173411.jpg.jpeg" alt="Top-Down Plan View" />
-      <br />
-      <sub><b>4. Top-Down Layout</b> — Sloped PVC foam board dry-leaf hopper, LM2596 buck & Arduino Nano</sub>
+      <sub><b>3. Top-Down Layout</b> — Sloped PVC foam board dry-leaf hopper, LM2596 buck & Arduino Nano</sub>
     </td>
   </tr>
 </table>
 
-> 🎥 **Watch it in action:** [`assets/20261126_173053.mp4`](assets/20261126_173053.mp4)
+> 🎥 **Watch it in action:** [`assets/demo_operation.mp4`](assets/demo_operation.mp4)
 
 ---
 
@@ -103,10 +96,11 @@ Raw: 186 | V: 0.91 | RED -> Dispensing dry leaves
 
 ```text
 ecobalance-composter/
-├── assets/                          # 4 prototype photos + demo video
+├── assets/                          # 3 prototype photos + demo video
+├── docs/                            # Project report PDF
+│   └── EcoBalance_Composter_Project_Report.pdf
 ├── firmware/main.ino                # Arduino Nano hysteresis FSM & servo control
 ├── components.md                    # Hardware components reference
-├── EcoBalance_Composter_Project_Report.pdf
 └── README.md
 ```
 
