@@ -79,7 +79,6 @@ void dispenseDryLeavesOnce() {
 void setup() {
   Serial.begin(9600);
 
-  pinMode(MQ135_PIN, INPUT);
   pinMode(GREEN_LED_PIN, OUTPUT);
   pinMode(YELLOW_LED_PIN, OUTPUT);
   pinMode(RED_LED_PIN, OUTPUT);
